@@ -1,0 +1,15 @@
+{
+  "gesichert": [
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/4bc52ae9-19e7-4022-921a-fed9b78e3b6a.webp",
+      "sources": [
+        "app/public/index.html",
+        "app/src/app-meta.json"
+      ],
+      "archivdatei": "app/public/export-medien/ba62cfc0bf24-4bc52ae9-19e7-4022-921a-fed9b78e3b6a.webp",
+      "spielpfad": "/export-medien/ba62cfc0bf24-4bc52ae9-19e7-4022-921a-fed9b78e3b6a.webp"
+    }
+  ],
+  "vorhandene_ersatzdateien": [],
+  "nicht_verfuegbar": []
+}

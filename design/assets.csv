@@ -1,0 +1,11 @@
+id,role,type,description,size/ratio,style line ref,source
+hero,full-screen cover and menu,image,Black gold hockey player on ice arena cinematic action,9:16,SCB01,generate
+launch,social launch cover,image,Hockey player and collision on illuminated rink,3:2,SCB01,generate
+skater,physics player sprite,image,Top-down black gold hockey skater,1:1,SCB01,generate
+defender,opponent sprite,image,Top-down white red hockey defender,1:1,SCB01,generate
+goalie,goalkeeper sprite,image,Top-down white red hockey goalie,1:1,SCB01,generate
+music,menu and game soundtrack,audio,Energetic stadium breakbeat instrumental,30 sec,SCB01,generate
+shot,puck release sound,audio,Sharp hockey stick hitting puck,1 sec,SCB01,generate
+check,body collision sound,audio,Padded hockey body check,1 sec,SCB01,generate
+goal,goal celebration sound,audio,Arena crowd celebration,4 sec,SCB01,generate
+logo,club branding,image,Original SC Bern logo,SVG,SCB01,reference_media[0]

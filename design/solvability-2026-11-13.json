@@ -1,0 +1,150 @@
+[
+  {
+    "level": 1,
+    "solvable": true,
+    "shots": [
+      {
+        "angle": -1.5707963267948966,
+        "power": 1
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "solvable": true,
+    "shots": [
+      {
+        "angle": -1.6107963267948966,
+        "power": 0.6
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "solvable": true,
+    "shots": [
+      {
+        "angle": -1.8494652726688388,
+        "power": 0.8
+      }
+    ]
+  },
+  {
+    "level": 4,
+    "solvable": true,
+    "shots": [
+      {
+        "angle": -1.2565411132006457,
+        "power": 0.8
+      },
+      {
+        "angle": -1.6308011006643857,
+        "power": 1
+      }
+    ]
+  },
+  {
+    "level": 5,
+    "solvable": true,
+    "shots": [
+      {
+        "angle": -1.6707963267948966,
+        "power": 1
+      },
+      {
+        "angle": -1.594987789358683,
+        "power": 1
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "solvable": true,
+    "shots": [
+      {
+        "angle": -1.8300279267585573,
+        "power": 0.8
+      }
+    ]
+  },
+  {
+    "level": 7,
+    "solvable": true,
+    "shots": [
+      {
+        "angle": -1.4924966677897853,
+        "power": 1
+      }
+    ]
+  },
+  {
+    "level": 8,
+    "solvable": true,
+    "shots": [
+      {
+        "angle": -1.3507963267948966,
+        "power": 1
+      },
+      {
+        "angle": -1.866447137316507,
+        "power": 1
+      }
+    ]
+  },
+  {
+    "level": 9,
+    "solvable": true,
+    "shots": [
+      {
+        "angle": -2.07061343531814,
+        "power": 0.8
+      },
+      {
+        "angle": -1.6798855991776498,
+        "power": 1
+      }
+    ]
+  },
+  {
+    "level": 10,
+    "solvable": true,
+    "shots": [
+      {
+        "angle": -1.2790794856044458,
+        "power": 0.8
+      },
+      {
+        "angle": -1.64402455839088,
+        "power": 1
+      }
+    ]
+  },
+  {
+    "level": 11,
+    "solvable": true,
+    "shots": [
+      {
+        "angle": -1.3107963267948965,
+        "power": 0.4
+      },
+      {
+        "angle": -1.5388226516628083,
+        "power": 1
+      }
+    ]
+  },
+  {
+    "level": 12,
+    "solvable": true,
+    "shots": [
+      {
+        "angle": -1.422103791580187,
+        "power": 0.6
+      },
+      {
+        "angle": -1.591277225917775,
+        "power": 1
+      }
+    ]
+  }
+]

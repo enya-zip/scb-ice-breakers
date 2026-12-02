@@ -1,0 +1,59 @@
+{
+  "testedAt": "2026-11-13T15:07:03.798Z",
+  "testScope": "Local browser input in practice; all 12 challenges and failed round; public campaign leaderboard blocked by deployment review",
+  "wins": [
+    {
+      "level": 1,
+      "score": 1800
+    },
+    {
+      "level": 2,
+      "score": 3600
+    },
+    {
+      "level": 3,
+      "score": 5400
+    },
+    {
+      "level": 4,
+      "score": 7280
+    },
+    {
+      "level": 5,
+      "score": 9160
+    },
+    {
+      "level": 6,
+      "score": 11620
+    },
+    {
+      "level": 7,
+      "score": 13960
+    },
+    {
+      "level": 8,
+      "score": 16080
+    },
+    {
+      "level": 9,
+      "score": 18080
+    },
+    {
+      "level": 10,
+      "score": 19960
+    },
+    {
+      "level": 11,
+      "score": 21960
+    },
+    {
+      "level": 12,
+      "score": 23960
+    }
+  ],
+  "loss": {
+    "phase": "failed",
+    "shots": 0
+  },
+  "errors": []
+}
